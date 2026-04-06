@@ -1,0 +1,127 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Bulk+ injected styles scoped to our container */
+#bulkplus-root {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  font-size: 14px;
+  color: #e9edef;
+  line-height: 1.5;
+  background-color: #111b21;
+}
+
+#bulkplus-root * {
+  box-sizing: border-box;
+}
+
+/* WhatsApp-inspired button styles */
+.bp-btn {
+  @apply inline-flex items-center justify-center gap-2 font-bold rounded px-4 py-2 transition-all duration-150 cursor-pointer select-none text-sm;
+}
+
+.bp-btn:active {
+  transform: scale(0.98);
+}
+
+.bp-btn-primary {
+  @apply bg-primary text-white;
+}
+
+.bp-btn-primary:hover {
+  @apply bg-primary-dark;
+}
+
+.bp-btn-secondary {
+  @apply bg-secondary text-white;
+}
+
+.bp-btn-danger {
+  @apply bg-danger text-white;
+}
+
+.bp-btn-danger:hover {
+  @apply bg-red-600;
+}
+
+.bp-btn-ghost {
+  @apply bg-transparent text-text-secondary border border-wa-border;
+}
+
+.bp-btn-ghost:hover {
+  @apply bg-wa-hover text-text-primary;
+}
+
+/* WhatsApp-inspired card */
+.bp-card {
+  @apply bg-wa-panel rounded-lg p-4 border border-wa-border shadow-sm;
+}
+
+/* WhatsApp-inspired input */
+.bp-input {
+  @apply w-full rounded lg:rounded-lg border border-wa-border bg-surface px-3 py-2 text-sm text-text-primary outline-none transition-colors duration-150;
+  caret-color: #00a884;
+}
+
+.bp-input::placeholder {
+  color: #8696a0;
+}
+
+.bp-input:focus {
+  @apply border-primary bg-wa-hover;
+}
+
+/* WhatsApp-inspired badge */
+.bp-badge {
+  @apply inline-flex items-center gap-1 rounded bg-wa-hover text-text-secondary px-2 py-0.5 text-xs font-semibold;
+}
+
+/* Sidebar slide-in animation */
+@keyframes slideIn {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+@keyframes slideInRTL {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(0); }
+}
+
+.bp-sidebar-enter {
+  animation: slideIn 0.3s cubic-bezier(0.1, 0.82, 0.25, 1);
+}
+
+[dir="rtl"] .bp-sidebar-enter {
+  animation: slideInRTL 0.3s cubic-bezier(0.1, 0.82, 0.25, 1);
+}
+
+/* Progress bar */
+.bp-progress {
+  @apply h-1.5 rounded-full bg-wa-border overflow-hidden;
+}
+
+.bp-progress-bar {
+  @apply h-full bg-primary transition-all duration-500 ease-out;
+}
+
+/* Scrollbar styling */
+#bulkplus-root ::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+#bulkplus-root ::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+#bulkplus-root ::-webkit-scrollbar-thumb {
+  @apply rounded-full bg-wa-border hover:bg-text-secondary;
+}
+
+/* Custom Utilities */
+.text-wa-secondary {
+  color: #8696a0;
+}
+.bg-wa-panel-hover {
+  background-color: #202c33;
+}
