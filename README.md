@@ -21,7 +21,7 @@ Bulk+ is a professional-grade WhatsApp Automation tool designed for personalized
 
 1.  **Clone the repository**:
     ```bash
-    git clone https://github.com/itady74/Bulk-plus.git
+    git clone https://github.com/Ryse-Studio/Bulk-plus.git
     ```
 2.  **Install dependencies**:
     ```bash
